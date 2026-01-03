@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inloggen | La Nobleza</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="neon-wrapper">
+    <div class="login-card">
+      <h1>La Nobleza</h1>
+      <p class="subtitle">Inloggen</p>
+<form novalidate>
+  <label class="sr-only" for="name">Naam</label>
+  <input id="name" type="text" placeholder="Naam" required />
+
+  <label class="sr-only" for="email">E-mailadres</label>
+  <input
+    id="email"
+    type="email"
+    placeholder="E-mailadres"
+    required
+    autocomplete="email"
+  />
+
+  <div class="password-field">
+    <label class="sr-only" for="password">Wachtwoord</label>
+    <input
+      id="password"
+      type="password"
+      placeholder="Wachtwoord"
+      required
+      autocomplete="new-password"
+    />
+    <button type="button" class="toggle-password" aria-label="Toon wachtwoord">
+      👁️
+    </button>
+  </div>
+
+  <div class="strength">
+    <span></span><span></span><span></span>
+  </div>
+
+  <button class="btn-login">Registreren</button>
+
+  <p class="register">
+    Al een account?
+    <a href="index.html">Inloggen</a>
+  </p>
+</form>
+
+    </div>
+  </div>
+<script src="script.js"></script>
+
+</body>
+</html>
